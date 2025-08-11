@@ -1,0 +1,11 @@
+POST http://localhost:8080/events
+content-type: application/json
+authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImJhcnJhY2swN0BnbWFpbC5jb20iLCJleHAiOjE3NDkzNjM5NjgsInVzZXJJZCI6NH0.vQomUntVH8w2IHe0OXD1mu-gXcZSXTHm0VepRjtO-So
+
+{
+    "title": "Test event 07",
+    "description": "Another test event 07",
+    "location": "A test location 07",
+    "dateTime": "2025-10-10T15:30:00.000Z"
+
+}

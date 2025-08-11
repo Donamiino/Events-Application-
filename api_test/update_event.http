@@ -1,0 +1,10 @@
+PUT http://localhost:8080/events/1
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImJhcnJhY2swOUBnbWFpbC5jb20iLCJleHAiOjE3NDk0NDY2NjYsInVzZXJJZCI6M30.VfzBFV8heyZCS01v1XHZhp5nypl_yPJQ2D1zZRYqOmg
+
+{
+    "title": "Updated test event z",
+    "description": "A test event (updated) z",
+    "location": "Updated test location !! zz",
+    "dateTime": "2025-06-01T09:41:00.000Z"
+}
